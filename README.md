@@ -26,4 +26,4 @@ A simple Java Spring Boot RESTful API for managing a movie collection.
 {
   "title": "Interstellar",
   "description": "A team of explorers travel through a wormhole in space."
-}
+}"# my-movie-api" 
